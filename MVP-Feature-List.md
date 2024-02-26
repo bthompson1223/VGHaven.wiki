@@ -25,3 +25,7 @@
 ## 6. User Profile Page
 
   * Logged in users can see a page to view, update, and delete their profiles
+
+## 7. Sticky posts for community owners
+  
+  * Logged in users that own a community can 'sticky' a post to the top of the list when that community is selected
