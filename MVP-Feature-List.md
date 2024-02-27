@@ -8,8 +8,6 @@
 
   * Logged In users can create, view, edit, and delete their communities
 
-# Bonus Features Planned:
-
 ## 3. Comments
 
   * Logged In users can create, view, and delete their comments
@@ -17,6 +15,8 @@
 ## 4. Likes
 
   * Logged in users can create, view, and delete a like on a post
+
+# Bonus Features:
 
 ## 5. Search
 
