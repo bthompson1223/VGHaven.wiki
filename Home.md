@@ -1,1 +1,1 @@
-Welcome to the GreenIt wiki!
+Welcome to the VGHaven wiki!
